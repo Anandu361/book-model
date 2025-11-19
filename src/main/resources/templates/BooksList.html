@@ -1,0 +1,16 @@
+<html>
+<body>
+<table border="1">
+   <tr>
+     <th>Name</th>
+     <th>Description</th>
+     <th>Price</th>
+   </tr>
+   <tr th:each="books : ${booklist}">
+      <td th:text="${books.book_title}"></td>
+      <td th:text="${books.author_name}"></td>
+      <td th:text="${books.price}"></td>
+   </tr>
+</table>
+</body>
+</html>
